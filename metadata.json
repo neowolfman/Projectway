@@ -1,0 +1,6 @@
+{
+  "name": "IT Project Management & FinOps Platform",
+  "description": "Enterprise-grade B2B Multi-tenant SaaS platform integrating project management, FinOps cost telemetry, developer-driven automation, and predictive SLA alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
